@@ -30,6 +30,7 @@ and LLMs
 - [llm-course](https://github.com/mlabonne/llm-course)
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)
 - [Writing an LLM from scratch](https://www.gilesthomas.com/2024/12/llm-from-scratch-1)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Post Training
 
